@@ -1,8 +1,12 @@
 Welcome to the pupil-size-detection wiki!
 
-##Current status:
-Developing the GUI
+#Current status:
+Developing the GUI and Working on the documentation
 
+#User's Manual
+
+#Developer's Manual
+The source code documentation can be found [here](https://github.com/tallesventura/pupil-size-detection/wiki/Developer's-Manual)
 ##Files
 On the following links you can find the the purpose of each file and the documentation for each of their functions.  
   
