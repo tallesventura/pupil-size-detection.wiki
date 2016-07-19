@@ -1,7 +1,7 @@
 Welcome to the pupil-size-detection wiki!
 
 #Current status:
-Developing the GUI and Working on the documentation
+Developing the GUI and Working on the documentation (user's guide and developer's guide)
 
 #User's Guide
 
