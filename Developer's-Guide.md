@@ -1,3 +1,10 @@
+#Dependencies
+* [OpenCV3](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_intro/py_intro.html)
+* [Matplotlib](http://matplotlib.org/)
+* [Numpy](http://www.numpy.org/)   
+* [PyQt4](https://riverbankcomputing.com/software/pyqt/intro)
+* [QtDesigner](http://doc.qt.io/qt-4.8/designer-manual.html)
+
 #Files and functions
 On the following links you can find the the purpose of each file and the documentation for each of their functions.  
   
