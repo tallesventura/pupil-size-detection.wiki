@@ -30,3 +30,7 @@ After you have finished installing the dependencies you need to follow these ste
 
 #Running the app
 
+##Linux 
+To run the app on Linux you can browse through your file system to be in project's folder. With a right click you can see the option `Open in Terminal`. After left click on this option a new terminal will pop up and you can just type:
+`python PDMain.py` on it and the application will start.
+
