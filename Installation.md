@@ -1,4 +1,4 @@
-#Dependencies
+#Installing the dependencies
 In order to the application to run, your computer has to have the following packages installed:
 * Anaconda Python 3.5 distribution
 * OpenCV3 Python library
@@ -22,5 +22,11 @@ After you have installed Anaconda, you need to install the OpenCV3 package into 
 
 2 - Type ```conda install -c menpo opencv3=3.1.0``` and press Enter
 
+#Downloading the app
+After you have finished installing the dependencies you need to follow these steps:  
+1 - access the project's source code GitHub repository [here](https://github.com/tallesventura/pupil-size-detection).  
+2 - Click on ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/download%20buttom.png) and then on `Download ZIP`.  
+3 - Decompress the file you have just downloaded.  
+
 #Running the app
-After you have finished installing the dependencies you can run the app.
+
