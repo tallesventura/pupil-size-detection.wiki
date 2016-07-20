@@ -17,6 +17,12 @@ After you have installed Anaconda, you need to install the OpenCV3 package into 
 
 2 - Type ```conda install -c menpo opencv3=3.1.0``` and press Enter
 
+##Mac
+1 - Copy the path to the folder where the source code of the app is stored.
+2 - Open a command line terminal window, you can do that by pressing 'command + space' and then searching for 'terminal'. Select the 'terminal' application.  
+3 - type `cd <“the path you copied goes here”>`, but you don’t keep the less than and greater than signs, only the quotations.  
+4 - type `python PDMain.py`.  
+
 ##Linux
 1 - Open the default terminal 
 
