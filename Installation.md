@@ -37,7 +37,7 @@ After you have finished installing the dependencies you need to follow these ste
 #Running the app
 
 ##Windows
-To run the app on Windows, press Ctrl + R, a new screen will pop up, into this new screen type "cmd" and hit enter. the terminal will show up, now type "cd pathfortheproject" on the terminal and hit enter. Finally, type "python PDMain.py" and the application will start.
+To run the app on Windows, press Ctrl + R, a new screen will pop up, into this new screen type 'cmd' and hit enter. the terminal will show up, now type 'cd "pathfortheproject"' on the terminal and hit enter. Finally, type 'python PDMain.py' and the application will start.
 
 ##Mac
 1 - Copy the path to the folder where the source code of the app is stored.  
