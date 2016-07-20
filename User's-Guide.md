@@ -30,5 +30,3 @@ Before we explain how to use the app we have to take a look on it's screens:
   
   
 ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/pupil%20detections.jpg)
-
-#Graphic User Interface
