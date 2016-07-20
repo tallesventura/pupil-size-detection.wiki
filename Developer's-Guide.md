@@ -13,3 +13,10 @@ On the following links you can find the the purpose of each file and the documen
 [parameter_selector.py](https://github.com/tallesventura/pupil-size-detection/wiki/parameter_selector.py)  
 [preProcessing.py](https://github.com/tallesventura/pupil-size-detection/wiki/preProcessing.py)  
 [videoProcessor.py](https://github.com/tallesventura/pupil-size-detection/wiki/videoProcessor.py) 
+
+#To do list
+* Finish the GUI for plotting the graph
+* Fully automate the pupil detection
+* Change the `graph_builder.py` file so that it works with an arbitrary amount of different video samples instead of only working for 4 at a time.
+* Fix bugs with the GUI codes.
+* Find a better meta-heuristic for parameter selection for the HoughCircles algorithm.
