@@ -42,3 +42,7 @@ Here's how a good and a bad detection look like
   
   
 ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/pupil%20detections.jpg)
+
+
+##Plotting the graph
+The graph plotting is not finished yet.
