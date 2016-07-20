@@ -11,12 +11,25 @@ This is a simplified flowchart of what the app does:
 ![simplified_flowchart](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/simplified%20flowchart.png)
   
 Before we explain how to use the app we have to take a look on it's screens:  
-* Home Screen
+* Home screen
 
 
 ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/MainWindow.png)
+
+
+* Pupil detection screen
+
+
+
+![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/SecondWindow.png)
   
 ##Uploading the video
+1 - On the home screen click on `Upload`.  
+2 - Find the video and select it.  
+
+##Detecting the pupil
+1 - After you have uploaded the video, the pupil detection window will be opened.  
+2 - Click on 
 
 
 #Flowchart
