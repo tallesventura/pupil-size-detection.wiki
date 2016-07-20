@@ -30,6 +30,9 @@ After you have finished installing the dependencies you need to follow these ste
 
 #Running the app
 
+##Windows
+To run the app on Windows, press Ctrl + R, a new screen will pop up, into this new screen type "cmd" and hit enter. the terminal will show up, now type "cd pathfortheproject" on the terminal and hit enter. Finally, type "python PDMain.py" and the application will start.
+
 ##Linux 
 To run the app on Linux you can browse through your file system to be in project's folder. With a right click you can see the option `Open in Terminal`. After left click on this option a new terminal will pop up and you can just type:
 `python PDMain.py` on it and the application will start.
