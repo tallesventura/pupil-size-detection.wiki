@@ -1,7 +1,7 @@
 #parameter_selector.py
 
 #Description
-This file contains the implementation of the ILS (Iterated Local Search) meta-heuristic to find parameters for the HoughCircles algorithm. We want to minimize the cost function given by: 
+This file contains the implementation of the [ILS (Iterated Local Search)](https://en.wikipedia.org/wiki/Iterated_local_search) meta-heuristic to find parameters for the OpenCV HoughCircles function. We want to minimize the cost function given by: 
 ![](http://api.gmath.guru/cgi-bin/gmath?C%3DPN_b%5Ccdot%20PC_b%2BPN_w%5Ccdot%20PC_w)
 where:
 * ![](http://api.gmath.guru/cgi-bin/gmath?C) is the cost
@@ -9,6 +9,8 @@ where:
 * ![](http://api.gmath.guru/cgi-bin/gmath?PC_b) is the percentage of black pixels in the circle
 * ![](http://api.gmath.guru/cgi-bin/gmath?PN_w) is the penalty for white pixels
 * ![](http://api.gmath.guru/cgi-bin/gmath?PC_w) is the percentage of white pixels in the circle
+
+For the ILS function, an initial solution is needed. It is from that initial solution that the algorithm will look for better solutions.
 
 #Functions
 
