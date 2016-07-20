@@ -6,7 +6,7 @@ Developing the GUI and Working on the documentation (user's guide and developer'
 #User's Guide
 The User's Guide can be found [here](https://github.com/tallesventura/pupil-size-detection/wiki/User's-Guide)  
 #Developer's Guide
-The source code documentation can be found [here](https://github.com/tallesventura/pupil-size-detection/wiki/Developer's-Manual)
+The source code documentation can be found [here](https://github.com/tallesventura/pupil-size-detection/wiki/Developer's-Guide)
 ##Files
 On the following links you can find the the purpose of each file and the documentation for each of their functions.  
   
