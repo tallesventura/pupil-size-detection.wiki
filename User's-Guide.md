@@ -6,6 +6,16 @@ For each patient, the input is a set of videos with different combinations of li
 The different steps of the process are usually done using a set of different tools. Some of then are very time consuming and require a lot of human assistance. This project aims to centralize the steps in one app and automate most of the steps in order to decrease the time needed to complete the process as well as simplifying it.
 
 
+#How to use it?
+This is a simplified flowchart of what the app does:
+![simplified_flowchart](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/simplified%20flowchart.png)
+  
+Before we explain how to use the app we have to take a look on it's screens:  
+* Home Screen
+  
+##Uploading the video
+
+
 #Flowchart
 ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/Flowchart%20pupil%20detection%20-%20New%20Page%20(2).png)
   
