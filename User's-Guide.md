@@ -29,17 +29,16 @@ Before we explain how to use the app we have to take a look on it's screens:
 
 ##Detecting the pupil
 1 - After you have uploaded the video, the pupil detection window will be opened.  
-2 - Click on 
+2 - Follow the flowchart below. The explanation on how to perform the individual steps is located right below the chart.    
+  
+![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/pupil%20detection%20chart.png)  
 
-
-#Flowchart
-![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/Flowchart%20pupil%20detection%20-%20New%20Page%20(2).png)
-  
-  
-  
-  
-  
-###Here's how a good and a bad detection look like 
+* To run the detection algorithm you need to click on `Run detection`.  
+* To indicate the pupil area you need to select the image on the list in the right hand side of the screen and click on `Edit image`.  
+* To delete an image you need to select the image on the list in the right hand side of the screen and click on `Delete image`.  
+* To save the detections you need to click on `Save`.  
+    
+Here's how a good and a bad detection look like 
   
   
 ![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/pupil%20detections.jpg)
