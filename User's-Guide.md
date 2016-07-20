@@ -12,6 +12,9 @@ This is a simplified flowchart of what the app does:
   
 Before we explain how to use the app we have to take a look on it's screens:  
 * Home Screen
+
+
+![](https://github.com/tallesventura/pupil-size-detection/blob/master/resources/MainWindow.png)
   
 ##Uploading the video
 
