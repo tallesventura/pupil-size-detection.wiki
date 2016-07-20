@@ -11,7 +11,7 @@ To run the application first you have to install the following dependences:
 * PyQt4 library
 
 Given that you can download the source from our GitHub page and run the following command:
-python PDMain.py
+`python PDMain.py`
 
 #User's Guide
 The User's Guide can be found [here](https://github.com/tallesventura/pupil-size-detection/wiki/User's-Guide) 
