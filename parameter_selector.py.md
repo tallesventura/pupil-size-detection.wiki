@@ -14,7 +14,7 @@ For the ILS function, an initial solution is needed. It is from that initial sol
 
 #Functions
 
-##calc_cost(black, white)
+##`calc_cost(black, white)`
 ###Description
 calculates the cost of the objective function
 ###Arguments
@@ -22,7 +22,7 @@ calculates the cost of the objective function
 * white: percentage of white pixels
 
 
-##local_search(img_gray_scale,img_bin,sol,cost,min_rad,max_rad)
+##`local_search(img_gray_scale,img_bin,sol,cost,min_rad,max_rad)`
 ###Description
 applies a local search on the neighborhood of the given solution
 ###Arguments
@@ -33,7 +33,7 @@ applies a local search on the neighborhood of the given solution
 * max_rad: 	maximum radius
 
 
-##ils(img_gray_scale,img_bin,sol,min_rad,max_rad)
+##`ils(img_gray_scale,img_bin,sol,min_rad,max_rad)`
 ###Description
 Implementation of the Iterated Local Search Meta-Heuristic
 ###Arguments
