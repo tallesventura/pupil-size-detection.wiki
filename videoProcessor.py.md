@@ -5,7 +5,7 @@ This file contains the function that makes the sampling on the videos.
 
 #Functions
 
-##run_sampling(dest_folder, video_path, cap_rate)
+##`run_sampling(dest_folder, video_path, cap_rate)`
 ###Description
 makes the video sampling, saving one frame every given amount of time determined by the cap_rate parameter.
 ###Arguments
