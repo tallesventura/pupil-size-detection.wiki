@@ -45,4 +45,4 @@ Here's how a good and a bad detection look like
 
 
 ##Plotting the graph
-The graph plotting is not finished yet.
+The graph plotting user interface is not finished yet.
